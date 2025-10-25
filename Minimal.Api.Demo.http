@@ -1,0 +1,42 @@
+@Host = http://localhost:5224
+
+### Get all products
+GET {{Host}}/api/products
+Accept: application/json
+
+###
+
+### Get product by id
+GET {{Host}}/api/products/1
+Accept: application/json
+
+###
+
+### Create a new product
+POST {{Host}}/api/products
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "Laptop",
+  "price": 1500
+}
+
+###
+
+### Update an existing product
+PUT {{Host}}/api/products/1
+Content-Type: application/json
+Accept: application/json
+
+{
+  "id": 1,
+  "name": "Gaming Laptop",
+  "price": 1800
+}
+
+###
+
+### Delete a product
+DELETE {{Host}}/api/products/1
+Accept: application/json
